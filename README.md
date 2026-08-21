@@ -1,4 +1,4 @@
-# Deloitte-Australia-s-Data-Analytics-Job-Simulation-
+# Deloitte-Australia-Data-Analytics-Job-Simulation-
  I recently participated in Deloitte's job simulation on the Forage platform, and it was incredibly useful to understand what it might be like to be part of the team at Deloitte.
 -Completed a Deloitte job simulation involving data analysis and forensic technology 
 -Created a data dashboard using Tableau 
