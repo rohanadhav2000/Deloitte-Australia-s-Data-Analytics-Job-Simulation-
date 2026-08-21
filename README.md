@@ -6,7 +6,7 @@
 I solved two tasks:
 
 
-Task 2: Gender Pay Equality Classification — Daikibo Industrials
+#Task 2: Gender Pay Equality Classification — Daikibo Industrials
 Background
 
 Following internal complaints about gender pay inequality, Daikibo Industrials' Forensic Tech team computed an Equality Score (-100 to +100, 0 = ideal) for each job role at each factory. This task classifies those scores into three equality classes to make the data actionable for HR and leadership.
@@ -27,7 +27,7 @@ Used an Excel formula (nested IF + ABS) rather than a hardcoded value, so the cl
 
 Applied across all 37 job role / factory rows in the dataset (4 factories × up to 11 job roles each).
 
-Tools
+#Tools
 
 Microsoft Excel
 
