@@ -23,9 +23,8 @@ Selected the factory with the highest downtime to produce the final filtered vie
 Tools
 
 Tableau
+<img width="1385" height="710" alt="Screenshot 2026-08-31 at 2 10 11 PM" src="https://github.com/user-attachments/assets/4c9f654c-2ffb-44d8-8902-3c7a9580ad38" />
 
-Files
-Daikibo_Dashboard_Submission.png — final dashboard screenshot, filtered to the top factory
 Key Findings
 Daikibo Factory Seiko (Osaka) had the highest potential downtime at 480 minutes, ahead of Shenzhen (420 min), Meiyo (110 min), and Berlin (20 min).
 Within Factory Seiko, the LaserWelder was responsible for all 480 minutes of downtime — the single most problematic device type at that location.
